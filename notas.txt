@@ -4,6 +4,8 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Resolver todos los ToDo que hay en los servicios :(
+
 ## Entrega 7 requerimientos
 
 - [ ] Actualizar Diagrama de Casos de Uso

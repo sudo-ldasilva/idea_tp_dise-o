@@ -4,7 +4,15 @@ tags: utn diseño tp
 
 ---
 
-## Entrega 6
+## Entrega 7 requerimientos
+
+- [ ] Actualizar Diagrama de Casos de Uso
+- [ ] Observabilidad en todos los servicios
+- [ ] autorestart --> Dockerfile
+- [ ] Rate limiting
+- [ ] Implementar gRPC o GraphQL
+
+## Entrega 6 correcciones
 
 - [ ] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
 - [ ] ..Notificaciones no debería estar conectado con el front?

@@ -9,6 +9,31 @@ tags: utn diseño tp
 - [ ] Actualizar Diagrama de Casos de Uso
 - [ ] Observabilidad en todos los servicios
 - [ ] autorestart --> Dockerfile
+> En tu caso, crearía un archivo llamado docker-compose.yml en la raíz del proyecto, al mismo nivel que tu Dockerfile y pom.xml.
+> ```
+> services:
+>   logistica:
+>     build:
+>       context: .
+>       dockerfile: Dockerfile
+>
+>     container_name: logistica
+>
+>     ports:
+>       - "8083:8083"
+>
+>     env_file:
+>       - .env
+>
+>     restart: unless-stopped
+>
+>     healthcheck:
+>       test: ["CMD", "curl", "-f", "http://localhost:8083/actuator/health"]
+>       interval: 30s
+>       timeout: 10s
+>       retries: 3
+>       start_period: 40s
+> ```
 - [ ] Rate limiting
 - [ ] Implementar gRPC o GraphQL
 

@@ -5,6 +5,10 @@ tags: utn diseño tp
 ---
 
 - [ ] Resolver todos los ToDo que hay en los servicios :(
+- [ ] Ver lo de cargar los datos de prueba automáticamente
+    <https://discord.com/channels/1494698859509579878/1568731855937871982/1572348706483601625>
+- [ ] Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
+- [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias, etc. o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios
 
 ## Entrega 7 requerimientos
 

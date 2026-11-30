@@ -4,15 +4,16 @@ tags: utn diseño tp
 
 ---
 
+## Entrega final
 - [ ] Resolver todos los ToDo que hay en los servicios :(
 - [x] Ver lo de cargar los datos de prueba automáticamente
     <https://discord.com/channels/1494698859509579878/1568731855937871982/1572348706483601625>
-- [ ] Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
+- [ ] ??? Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
 - [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias y camioneros o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios en todos los servicios
+- [ ] Actualizar Diagrama de Casos de Uso
 
 ## Entrega 7 requerimientos
 
-- [ ] Actualizar Diagrama de Casos de Uso
 - [ ] Observabilidad en todos los servicios
 - [ ] autorestart --> Dockerfile
 > En tu caso, crearía un archivo llamado docker-compose.yml en la raíz del proyecto, al mismo nivel que tu Dockerfile y pom.xml.
@@ -41,10 +42,9 @@ tags: utn diseño tp
 >       start_period: 40s
 > ```
 - [ ] Rate limiting
-- [ ] Implementar gRPC o GraphQL
+- [-] Implementar gRPC o GraphQL
 
 ## Entrega 6 correcciones
-
 - [ ] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
 - [ ] ..Notificaciones no debería estar conectado con el front?
 - [ ] calendario como despegar?
@@ -62,25 +62,26 @@ tags: utn diseño tp
 
 ## Endpoints faltantes para que el front consuma al back:
 Acceso:
-  - [ ] Donaciones del ultimo mes que tengan imagenes
-  - [ ] Depositos de donaciones anteriores
+  - [x] Donaciones del ultimo mes que tengan imagenes
+  - [x] Depositos de donaciones anteriores
 
 Donante (ver como aplicar el filtro del donante en cada endpoint segun como se maneje con autenticacion):
   - [ ] Donaciones independientes (mostrar los bienes incluidos y la cantidad) del donante pudiendo filtrar por estado, categoria y subcategoria, y con paginacion
-  - [ ] Rutas de las entregas activas
-  - [ ] Categoria de incentivos e insignias (GET del donante)
-  - [ ] Notificaciones del donante (poder filtrar por si fueron leidas o no)
-  - [ ] Marcar todas las notificaciones como leidas? (o lo maneja el front?)
+  - [ ] La persona donante debe poder filtrar sus donaciones realizadas por estado y categoría o subcategoría/s de bienes entregados.
+  - [x] Rutas de las entregas activas
+  - [~] Categoria de incentivos e insignias (GET del donante)
+  - [~] Notificaciones del donante (poder filtrar por si fueron leidas o no)
+  - [~] Marcar todas las notificaciones como leidas? (o lo maneja el front?)
 
 Entidad (ver lo mismo de autenticacion que el donante):
   - [ ] Implementar paginacion en el GET de las necesidades individuales
   - [ ] Ver las donaciones que se le fueron asignadas (tambien con paginacion)
-  - [ ] Rutas de las entregas activas
+  - [x] Rutas de las entregas activas
   - [ ] Ver sus entregas que estan en estado "en traslado"? (para marcarlas como exitosa o fallida)
 
 Administrador:
-  - [ ] Bienes en deposito ("En deposito", "Asignacion realizada" y "Vencida") con paginacion
-  - [ ] Donaciones independientes "en deposito"
+  - [-] Bienes en deposito ("En deposito", "Asignacion realizada" y "Vencida") con paginacion
+  - [x] Donaciones independientes "en deposito"
 
 ## Entrega 5
 

@@ -14,7 +14,7 @@ tags: utn diseño tp
 
 ## Entrega 7 requerimientos
 
-- [ ] Observabilidad en todos los servicios
+- [-] Observabilidad en todos los servicios
 - [ ] autorestart --> Dockerfile
 > En tu caso, crearía un archivo llamado docker-compose.yml en la raíz del proyecto, al mismo nivel que tu Dockerfile y pom.xml.
 > ```

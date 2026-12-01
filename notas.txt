@@ -66,21 +66,21 @@ Acceso:
   - [x] Depositos de donaciones anteriores
 
 Donante (ver como aplicar el filtro del donante en cada endpoint segun como se maneje con autenticacion):
-  - [ ] Donaciones independientes (mostrar los bienes incluidos y la cantidad) del donante pudiendo filtrar por estado, categoria y subcategoria, y con paginacion
-  - [ ] La persona donante debe poder filtrar sus donaciones realizadas por estado y categoría o subcategoría/s de bienes entregados.
+  - [x] Donaciones independientes (mostrar los bienes incluidos y la cantidad) del donante pudiendo filtrar por estado, categoria y subcategoria, y con paginacion
+  - [?] La persona donante debe poder filtrar sus donaciones realizadas por estado y categoría o subcategoría/s de bienes entregados.
   - [x] Rutas de las entregas activas
   - [~] Categoria de incentivos e insignias (GET del donante)
   - [~] Notificaciones del donante (poder filtrar por si fueron leidas o no)
   - [~] Marcar todas las notificaciones como leidas? (o lo maneja el front?)
 
 Entidad (ver lo mismo de autenticacion que el donante):
-  - [ ] Implementar paginacion en el GET de las necesidades individuales
-  - [ ] Ver las donaciones que se le fueron asignadas (tambien con paginacion)
+  - [?] Implementar paginacion en el GET de las necesidades individuales
+  - [x] Ver las donaciones que se le fueron asignadas (tambien con paginacion)
   - [x] Rutas de las entregas activas
-  - [ ] Ver sus entregas que estan en estado "en traslado"? (para marcarlas como exitosa o fallida)
+  - [x] Ver sus entregas que estan en estado "en traslado"? (para marcarlas como exitosa o fallida)
 
 Administrador:
-  - [-] Bienes en deposito ("En deposito", "Asignacion realizada" y "Vencida") con paginacion
+  - [x] Bienes en deposito ("En deposito", "Asignacion realizada" y "Vencida") con paginacion
   - [x] Donaciones independientes "en deposito"
 
 ## Entrega 5

@@ -43,7 +43,7 @@ tags: utn diseño tp
 >       retries: 3
 >       start_period: 40s
 > ```
-- [ ] Rate limiting
+- [-] Rate limiting
 - [-] Implementar gRPC o GraphQL
 
 ## Entrega 6 correcciones

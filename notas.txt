@@ -4,6 +4,8 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
+
 ## Entrega final
 - [ ] Resolver todos los ToDo que hay en los servicios :(
 - [x] Ver lo de cargar los datos de prueba automáticamente

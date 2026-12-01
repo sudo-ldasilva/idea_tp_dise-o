@@ -47,7 +47,7 @@ tags: utn diseño tp
 - [-] Implementar gRPC o GraphQL
 
 ## Entrega 6 correcciones
-- [ ] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
+- [x] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
 - [ ] ..Notificaciones no debería estar conectado con el front?
 - [ ] calendario como despegar?
 - [ ] que lo del bien del admin sea otra cosa porque si hay muchos bienes es muy largo, usar otro tipo de cajitas

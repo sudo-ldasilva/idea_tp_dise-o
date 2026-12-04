@@ -4,7 +4,8 @@ tags: utn diseño tp
 
 ---
 
-- [ ] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
+- [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
+
 
 ## Entrega final
 - [ ] Resolver todos los ToDo que hay en los servicios :(
@@ -13,6 +14,12 @@ tags: utn diseño tp
 - [ ] ??? Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
 - [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias y camioneros o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios en todos los servicios
 - [ ] Actualizar Diagrama de Casos de Uso
+- [ ] Hacer diagrama de secuencia
+- [ ] Verificar casos de uso
+
+> agregar justificación de porqué solo podemos tener 100 usuarios
+> para el video: mostrar lo más importante. Y mostrar con un archivo de 50 usuarios. Del código mostrar si sirve para explicar una decisión o hacerlo con algún diagrama. Podemos hacer voice en off..
+> presentación con Lucho puede ser cualquier día de la semana. Mandar mail con el drive y él manda horarios disponibles, desde el 7 al 17..
 
 ## Entrega 7 requerimientos
 

@@ -25,8 +25,8 @@ tags: utn diseño tp
 
 ## Entrega 7 requerimientos
 
-- [-] Observabilidad en todos los servicios
-- [ ] autorestart --> Dockerfile
+- [x] Observabilidad en todos los servicios
+- [x] autorestart --> Dockerfile
 > En tu caso, crearía un archivo llamado docker-compose.yml en la raíz del proyecto, al mismo nivel que tu Dockerfile y pom.xml.
 > ```
 > services:
@@ -52,7 +52,7 @@ tags: utn diseño tp
 >       retries: 3
 >       start_period: 40s
 > ```
-- [-] Rate limiting
+- [x] Rate limiting
 - [-] Implementar gRPC o GraphQL
 
 ## Entrega 6 correcciones
@@ -64,8 +64,8 @@ tags: utn diseño tp
 - [ ] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
 - [ ] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
 - [ ] si se ingresa un registrar donante, no se borre todo, te marque lo que está mal
-- [ ] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
-- [ ] tener otra alternativa además de social login con google
+- [-] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
+- [~] tener otra alternativa además de social login con google
 
 - [ ] Autenticacion: completar el diagrama de arquitectura
 - [ ] Autenticacion: necesitamos diagrama de clase

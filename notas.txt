@@ -5,7 +5,9 @@ tags: utn diseño tp
 ---
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
-
+- [ ] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
+- [ ] Implementar GraphQL en el front
+- [ ] Terminar de configurar Keycloak local
 
 ## Entrega final
 - [ ] Resolver todos los ToDo que hay en los servicios :(

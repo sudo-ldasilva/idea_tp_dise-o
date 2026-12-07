@@ -8,6 +8,9 @@ tags: utn diseño tp
 - [ ] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
 - [ ] Implementar GraphQL en el front
 - [ ] Terminar de configurar Keycloak local
+- [ ] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
+
+> Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 
 ## Entrega final
 - [ ] Resolver todos los ToDo que hay en los servicios :(

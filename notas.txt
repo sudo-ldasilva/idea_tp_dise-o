@@ -4,10 +4,20 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
+- [ ] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
+- [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
+- [ ] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
+- [ ] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
+- [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
+- [ ] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
+- [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
+- [ ] El menú de "acerca de" no hace falta que sea un desplegable si tiene una sola opción
+- [ ] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
 - [x] El toggle de mostrar insignias no funciona como donante en el front para las insignias
 - [x] En Mi Perfil desde el front de Donante aparece vacío el "Donante desde"
 - [ ] Seguimiento de Entregas no funciona las fotos no funcionan. También si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
-- [ ] Mi Perfil de Donante está mockeado
+- [x] Mi Perfil de Donante está mockeado
 
 - [ ] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
 - [ ] En Seguimiento de Entregas en Donantes no marca nada el mapa y camion asignado aparece como "sin asignar"
@@ -28,11 +38,14 @@ tags: utn diseño tp
     - [ ] Todas las pestañas de Entidad Beneficiaria
     - [ ] Todas las pestañas de Donante
     - [ ] Todas las pestañas de Chofer
-- [ ] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
+- [x] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
+- [ ] Implementar referencia_id en Keycloak para almacenar la patente del Camion del Chofer
 - [ ] Ver que decir en el video (script)
 - [ ] Hacer el video
 - [ ] Hacer la documentación de la API
 - [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
+
+- [ ] Agregar el envío a logística al script
 
 > Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 

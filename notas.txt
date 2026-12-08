@@ -9,7 +9,10 @@ tags: utn diseño tp
 - [ ] Implementar GraphQL en el front
 - [ ] Terminar de configurar Keycloak local
 - [ ] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
-- [ ] Actualizar diagramas
+- [ ] Actualizar diagramas (clases, entidad relacion)
+- [ ] Juntar y expandir las justificaciones de diseño
+- [ ] Hacer diagrama de secuencia
+- [ ] ¿Casos de prueba? ¿Qué carajo es eso? ¿Los tests?
 - [ ] Hacer deploy en azure de los servicios y keycloak
 - [ ] Eliminar el mocking del front-end
     - [ ] Todas las pestañas de Entidad Beneficiaria
@@ -18,6 +21,8 @@ tags: utn diseño tp
 - [ ] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
 - [ ] Ver que decir en el video (script)
 - [ ] Hacer el video
+- [ ] Hacer la documentación de la API
+- [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta)
 
 > Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 

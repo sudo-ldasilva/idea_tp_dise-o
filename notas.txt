@@ -4,6 +4,11 @@ tags: utn diseño tp
 
 ---
 
+- [ ] El toggle de mostrar insignias no funciona como donante en el front para las insignias
+- [ ] En Mi Perfil desde el front de Donante aparece vacío el "Donante desde"
+- [ ] Seguimiento de Entregas no funciona. Tengo donaciones que iniciaron la ruta pero no aparecen en el front (pasa lo mismo para donaciones entregadas)
+- [ ] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
+
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
 - [ ] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
 - [ ] Implementar GraphQL en el front

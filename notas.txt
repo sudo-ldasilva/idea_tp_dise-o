@@ -9,6 +9,8 @@ tags: utn diseño tp
 - [ ] Implementar GraphQL en el front
 - [ ] Terminar de configurar Keycloak local
 - [ ] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
+- [ ] Actualizar diagramas
+- [ ] Hacer deploy en azure de los servicios y keycloak
 
 > Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 

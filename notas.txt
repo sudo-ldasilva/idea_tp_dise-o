@@ -13,6 +13,8 @@ tags: utn diseño tp
 - [ ] Hacer deploy en azure de los servicios y keycloak
 - [ ] Eliminar el mocking del front-end
 - [ ] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
+- [ ] Ver que decir en el video (script)
+- [ ] Hacer el video
 
 > Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 

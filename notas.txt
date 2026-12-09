@@ -21,10 +21,10 @@ tags: utn diseño tp
 - [ ] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
 - [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
 - [ ] El menú de "acerca de" no hace falta que sea un desplegable si tiene una sola opción
-- [ ] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
+- [x] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
 - [x] El toggle de mostrar insignias no funciona como donante en el front para las insignias
 - [x] En Mi Perfil desde el front de Donante aparece vacío el "Donante desde"
-- [ ] Seguimiento de Entregas no funciona las fotos no funcionan. También si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
+- [ ] Seguimiento de Entregas si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
 - [x] Mi Perfil de Donante está mockeado
 
 - [ ] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
@@ -53,7 +53,7 @@ tags: utn diseño tp
 - [ ] Hacer la documentación de la API
 - [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
 
-- [ ] Agregar el envío a logística al script
+- [x] Agregar el envío a logística al script
 
 > Cambios en autenticación para que funcione en Render: [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 
@@ -65,7 +65,6 @@ tags: utn diseño tp
 - [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias y camioneros o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios en todos los servicios
 - [ ] Actualizar Diagrama de Casos de Uso
 - [ ] Hacer diagrama de secuencia
-- [ ] Verificar casos de uso
 
 > agregar justificación de porqué solo podemos tener 100 usuarios
 > para el video: mostrar lo más importante. Y mostrar con un archivo de 50 usuarios. Del código mostrar si sirve para explicar una decisión o hacerlo con algún diagrama. Podemos hacer voice en off..
@@ -112,12 +111,12 @@ tags: utn diseño tp
 - [ ] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
 - [ ] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
 - [ ] si se ingresa un registrar donante, no se borre todo, te marque lo que está mal
-- [-] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
+- [x] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
 - [~] tener otra alternativa además de social login con google
 
 - [ ] Autenticacion: completar el diagrama de arquitectura
 - [ ] Autenticacion: necesitamos diagrama de clase
-- [ ] Autenticacion: que todos puedan probar autenticación
+- [x] Autenticacion: que todos puedan probar autenticación
 
 ## Endpoints faltantes para que el front consuma al back:
 Acceso:
@@ -168,7 +167,7 @@ Administrador:
 - [x] Probar el back hasta que caiga
 - [ ] Probar back-end en al nube por completo, y su interacción con los demás servicios
 
-- [ ] Probar más de un servicio de logística corriendo
+- [x] Probar más de un servicio de logística corriendo
 - [ ] Probar más de una donación por necesidad
 - [x] La asignacion no checkea si la donacion ya está asignada
 - [x] Incentivos debe recibir (y guardar) como atributo del Donante un atributo "nombre" (que en el caso de PersonaHumana es nombreYApellido y PersonaJuridica es razonSocial) que luego se envia a n8n.

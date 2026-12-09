@@ -4,6 +4,11 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
+- [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias
+- [ ] Se tiene que poder especificar la dirección del depósito en "Ingreso al depósito" en el Administrador. Por ahora está hardcodeado en Medrano 951 internamente (mockeado)
+- [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema
+
 - [ ] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
 - [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
 - [ ] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
@@ -11,7 +16,7 @@ tags: utn diseño tp
 - [ ] En Ingreso al depósito en Admin, debería poder cargar más de un bien para una misma donación. Actualmente solo se puede un bien en el front
 - [ ] En Ingreso al depósito en Admin, la unidades debe ser un texto porque ya están dentro de la subcategoria como atributo
 - [ ] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
-- [ ] Al importar el CSV, no se envían a incentivos los usuarios creados...
+- [x] Al importar el CSV, no se envían a incentivos los usuarios creados...
 - [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
 - [ ] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
 - [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
@@ -33,7 +38,7 @@ tags: utn diseño tp
 - [x] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
-- [ ] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
+- [-] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
 - [ ] Implementar GraphQL en el front
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
@@ -64,7 +69,7 @@ tags: utn diseño tp
 - [ ] ??? Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
 - [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias y camioneros o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios en todos los servicios
 - [ ] Actualizar Diagrama de Casos de Uso
-- [ ] Hacer diagrama de secuencia
+- [~] Hacer diagrama de secuencia
 
 > agregar justificación de porqué solo podemos tener 100 usuarios
 > para el video: mostrar lo más importante. Y mostrar con un archivo de 50 usuarios. Del código mostrar si sirve para explicar una decisión o hacerlo con algún diagrama. Podemos hacer voice en off..

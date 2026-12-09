@@ -4,6 +4,13 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
+- [ ] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
+- [ ] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia
+- [ ] En Ingreso al depósito en Admin, debería poder cargar más de un bien para una misma donación. Actualmente solo se puede un bien en el front
+- [ ] En Ingreso al depósito en Admin, la unidades debe ser un texto porque ya están dentro de la subcategoria como atributo
+- [ ] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
+- [ ] Al importar el CSV, no se envían a incentivos los usuarios creados...
 - [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
 - [ ] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
 - [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
@@ -20,26 +27,26 @@ tags: utn diseño tp
 - [x] Mi Perfil de Donante está mockeado
 
 - [ ] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
-- [ ] En Seguimiento de Entregas en Donantes no marca nada el mapa y camion asignado aparece como "sin asignar"
-- [ ] Redes sociales en el front
-- [ ] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"
+- [x] En Seguimiento de Entregas en Donantes no marca nada el mapa y camion asignado aparece como "sin asignar"
+- [ ] Redes sociales en el front (completar links con instagram y linkedin que ya tenemos - pero no usamos xd)
+- [x] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
 - [ ] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
 - [ ] Implementar GraphQL en el front
-- [ ] Terminar de configurar Keycloak local
-- [ ] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
+- [x] Terminar de configurar Keycloak local
+- [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 - [ ] Actualizar diagramas (clases, entidad relacion)
 - [ ] Juntar y expandir las justificaciones de diseño
 - [ ] Hacer diagrama de secuencia
 - [ ] ¿Casos de prueba? ¿Qué carajo es eso? ¿Los tests?
 - [ ] Hacer deploy en azure de los servicios y keycloak
-- [ ] Eliminar el mocking del front-end
-    - [ ] Todas las pestañas de Entidad Beneficiaria
-    - [ ] Todas las pestañas de Donante
-    - [ ] Todas las pestañas de Chofer
+- [-] Eliminar el mocking del front-end
+    - [-] Todas las pestañas de Entidad Beneficiaria
+    - [-] Todas las pestañas de Donante
+    - [-] Todas las pestañas de Chofer
 - [x] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
-- [ ] Implementar referencia_id en Keycloak para almacenar la patente del Camion del Chofer
+- [x] Implementar referencia_id en Keycloak para almacenar la patente del Camion del Chofer
 - [ ] Ver que decir en el video (script)
 - [ ] Hacer el video
 - [ ] Hacer la documentación de la API

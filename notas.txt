@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
 - [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
 - [ ] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
 - [ ] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia

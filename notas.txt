@@ -20,7 +20,7 @@ tags: utn diseño tp
 - [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
 - [ ] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
 - [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
-- [ ] El menú de "acerca de" no hace falta que sea un desplegable si tiene una sola opción
+- [ ] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
 - [x] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
 - [x] El toggle de mostrar insignias no funciona como donante en el front para las insignias
 - [x] En Mi Perfil desde el front de Donante aparece vacío el "Donante desde"
@@ -29,7 +29,7 @@ tags: utn diseño tp
 
 - [~] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
 - [x] En Seguimiento de Entregas en Donantes no marca nada el mapa y camion asignado aparece como "sin asignar"
-- [ ] Redes sociales en el front (completar links con instagram y linkedin que ya tenemos - pero no usamos xd)
+- [x] Redes sociales en el front (completar links con instagram y linkedin que ya tenemos - pero no usamos xd)
 - [x] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
@@ -100,7 +100,7 @@ tags: utn diseño tp
 >       start_period: 40s
 > ```
 - [x] Rate limiting
-- [-] Implementar gRPC o GraphQL
+- [x] Implementar gRPC o GraphQL
 
 ## Entrega 6 correcciones
 - [x] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
@@ -153,7 +153,7 @@ Administrador:
 
 - [-] Testear cola de notificaciones en gran volumen
     - [ ] Probar que SMS funcione correctamente
-    - [x] Probar que WPP funcione correctamente
+    - [ ] Probar que WPP funcione correctamente
 > WPP Tiene templates, no mensajes específicos
 
 - [x] ¿Implementar exception handler en Notificaciones? Creo que no haría falta pq el POST no falla, ocurren fallos internos... Pero igual habría que ver cómo manejar esos casos donde se tiran excepciones (o sea catchearlas en el código)
@@ -165,7 +165,7 @@ Administrador:
 - [x] Una notificacion de entrega fallida si o si debe tener una justificacion, tenemos que ver de como verificar en logistica que no sea null
 - [x] Revisar test incentivosCaidoNoDejaDonacionSegmentadaEnBD()
 - [x] Probar el back hasta que caiga
-- [ ] Probar back-end en al nube por completo, y su interacción con los demás servicios
+- [x] Probar back-end en al nube por completo, y su interacción con los demás servicios
 
 - [x] Probar más de un servicio de logística corriendo
 - [ ] Probar más de una donación por necesidad

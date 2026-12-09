@@ -27,7 +27,7 @@ tags: utn diseño tp
 - [ ] Seguimiento de Entregas si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
 - [x] Mi Perfil de Donante está mockeado
 
-- [ ] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
+- [~] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)
 - [x] En Seguimiento de Entregas en Donantes no marca nada el mapa y camion asignado aparece como "sin asignar"
 - [ ] Redes sociales en el front (completar links con instagram y linkedin que ya tenemos - pero no usamos xd)
 - [x] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"

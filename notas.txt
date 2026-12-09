@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En el front, en la pantalla de inicio, eliminar "y verificadas" de "donaciones entregadas y verificadas"
 - [ ] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
 - [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias
 - [ ] Se tiene que poder especificar la dirección del depósito en "Ingreso al depósito" en el Administrador. Por ahora está hardcodeado en Medrano 951 internamente (mockeado)

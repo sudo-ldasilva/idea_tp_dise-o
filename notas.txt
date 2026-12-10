@@ -17,24 +17,24 @@ tags: utn diseño tp
 - [ ] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
 - [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
 - [ ] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
-- [ ] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia
-- [ ] En Ingreso al depósito en Admin, debería poder cargar más de un bien para una misma donación. Actualmente solo se puede un bien en el front
-- [ ] En Ingreso al depósito en Admin, la unidades debe ser un texto porque ya están dentro de la subcategoria como atributo
-- [ ] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
+- [x] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia
+- [x] En Ingreso al depósito en Admin, debería poder cargar más de un bien para una misma donación. Actualmente solo se puede un bien en el front
+- [x] En Ingreso al depósito en Admin, la unidades debe ser un texto porque ya están dentro de la subcategoria como atributo
+- [x] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
 - [x] Al importar el CSV, no se envían a incentivos los usuarios creados...
 - [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
 - [ ] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
 - [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
 - [ ] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
-- [ ] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
+- [x] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
 - [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
 - [ ] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
 - [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
-- [ ] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
+- [x] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
 - [x] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
 - [x] El toggle de mostrar insignias no funciona como donante en el front para las insignias
 - [x] En Mi Perfil desde el front de Donante aparece vacío el "Donante desde"
-- [ ] Seguimiento de Entregas si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
+- [x] Seguimiento de Entregas si hay varias entregas en una misma dirección, se solapan en el mapa y solo se muestra una.
 - [x] Mi Perfil de Donante está mockeado
 
 - [~] Logistica repite direcciones clonadas ![](~/Desktop/Motaza 2026-12-08 15.55.50.png)

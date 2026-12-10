@@ -4,6 +4,8 @@ tags: utn diseño tp
 
 ---
 
+- [ ] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
+- [ ] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
 - [ ] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front
 - [x] En el front, en la pantalla de inicio, eliminar "y verificadas" de "donaciones entregadas y verificadas"
 - [ ] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?

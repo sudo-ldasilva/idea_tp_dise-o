@@ -4,14 +4,18 @@ tags: utn diseño tp
 
 ---
 
-- [ ] Falta poder cargar una imagen del bien donado en la pantalla de "Ingreso al depósito" en Administrador
-- [ ] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
-- [ ] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
+- [ ] Eliminar "Entrega registrada" de la pagina de confirmar recepcion de entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580629494358614016)
+- [ ] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
+- [ ] Codigo medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
+- [x] Falta poder cargar una imagen del bien donado en la pantalla de "Ingreso al depósito" en Administrador
+- [x] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
+- [x] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
 - [ ] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front
 - [x] En el front, en la pantalla de inicio, eliminar "y verificadas" de "donaciones entregadas y verificadas"
 - [ ] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
 - [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes
-- [ ] Se tiene que poder especificar la dirección del depósito en "Ingreso al depósito" en el Administrador. Por ahora está hardcodeado en Medrano 951 internamente (mockeado)
+- [-] Se tiene que poder especificar la dirección del depósito en "Ingreso al depósito" en el Administrador. Por ahora está hardcodeado en Medrano 951 internamente (mockeado)
+            En Brave
 - [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema
 
 - [ ] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
@@ -23,12 +27,15 @@ tags: utn diseño tp
 - [x] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
 - [x] Al importar el CSV, no se envían a incentivos los usuarios creados...
 - [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
-- [ ] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
+- [-] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
+            (En el claudio de Milu)
 - [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
-- [ ] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
+- [-] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
+            En Librewolf
 - [x] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
 - [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
-- [ ] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
+- [-] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
+            En librewolf
 - [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
 - [x] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
 - [x] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
@@ -43,14 +50,14 @@ tags: utn diseño tp
 - [x] Probar el mapa de seguimiento de camiones en el front de donante para multiples "Paradas" / "Entregas"
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
-- [-] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
+- [x] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
 - [ ] Implementar GraphQL en el front
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 - [ ] Actualizar diagramas (clases, entidad relacion)
 - [ ] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
-- [ ] ¿Casos de prueba? ¿Qué carajo es eso? ¿Los tests?
+- [ ] Casos de prueba
 - [ ] Hacer deploy en azure de los servicios y keycloak
 - [-] Eliminar el mocking del front-end
     - [-] Todas las pestañas de Entidad Beneficiaria
@@ -61,7 +68,7 @@ tags: utn diseño tp
 - [ ] Ver que decir en el video (script)
 - [ ] Hacer el video
 - [ ] Hacer la documentación de la API
-- [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
+- [-] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
 
 - [x] Agregar el envío a logística al script
 
@@ -114,7 +121,7 @@ tags: utn diseño tp
 
 ## Entrega 6 correcciones
 - [x] agregar etiquetas con <> de cada componente. Ejemplo <external> <service> <bd> <externo>
-- [ ] ..Notificaciones no debería estar conectado con el front?
+- [x] ..Notificaciones no debería estar conectado con el front?
 - [ ] calendario como despegar?
 - [ ] que lo del bien del admin sea otra cosa porque si hay muchos bienes es muy largo, usar otro tipo de cajitas
 - [ ] que el selector de fechas en la de vencimiento te diga automáticamente un ejemplo después de ingresar la de ingreso

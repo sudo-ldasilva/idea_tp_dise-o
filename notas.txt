@@ -59,6 +59,7 @@ tags: utn diseño tp
 - [~] Hacer diagrama de secuencia
 - [ ] Casos de prueba
 - [ ] Hacer deploy en azure de los servicios y keycloak
+- [ ] Configurar n8n en Azure
 - [-] Eliminar el mocking del front-end
     - [-] Todas las pestañas de Entidad Beneficiaria
     - [-] Todas las pestañas de Donante

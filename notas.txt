@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Falta poder cargar una imagen del bien donado en la pantalla de "Ingreso al depósito" en Administrador
 - [ ] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
 - [ ] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
 - [ ] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front

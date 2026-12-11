@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
 - [ ] En Entidad Beneficiaria no debe poder cargar en la necesidad el bien, solo categoria y subcategoria
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
@@ -32,7 +33,7 @@ tags: utn diseño tp
 - [x] En Ingreso al depósito en Admin, la unidades debe ser un texto porque ya están dentro de la subcategoria como atributo
 - [x] En Entidad Beneficiaria puedo ingresar manualmente un texto para el bien que necesito, cuando en realidad debe ser un desplegable para seleccionar...
 - [x] Al importar el CSV, no se envían a incentivos los usuarios creados...
-- [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
+- [x] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
 - [x] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
 - [x] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
 - [x] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)

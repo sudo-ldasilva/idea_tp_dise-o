@@ -285,6 +285,7 @@ Administrador:
     - Logística: 8083
     - Frontend: 8084
     - Autenticación: 8085
+    - Keycloak: 8180
 
 - Deploy:
     - Donaciones: https://ddsi-k3002-g6-2026-donaciones.onrender.com

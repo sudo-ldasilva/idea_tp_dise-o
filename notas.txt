@@ -4,6 +4,10 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Arreglar SMS Texbee (Celu de Anto)
+- [ ] Volver a pedir Twilio
+- [x] Eliminar el UUID de los bienes en la página de "asignaciones realizadas" de Entidad beneficiaria en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580730106194821236)
+- [ ] Probar si aparecen las donaciones vencidas
 - [ ] Eliminar "Entrega registrada" de la pagina de confirmar recepcion de entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580629494358614016)
 - [ ] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
 - [ ] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
@@ -18,7 +22,7 @@ tags: utn diseño tp
             En Brave
 - [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
 
-- [ ] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
+- [x] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
 - [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
 - [ ] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
 - [x] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia
@@ -29,7 +33,7 @@ tags: utn diseño tp
 - [ ] En importación de CSV la barra de progreso sigue siendo incorrecta. Llego al 100% y tardo bastante más
 - [-] Cuando registro la necesidad y selecciono como unidad "litros" ("l") y le asigna "kg" igualmente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579983348535787573)
             (En el claudio de Milu)
-- [ ] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
+- [x] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
 - [-] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
             En Librewolf
 - [x] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
@@ -54,7 +58,8 @@ tags: utn diseño tp
 - [ ] Implementar GraphQL en el front
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
-- [ ] Actualizar diagramas (clases, entidad relacion)
+- [x] Actualizar diagrama clases
+- [ ] Actualizar diagrama entidad relacion
 - [ ] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
 - [ ] Casos de prueba
@@ -81,7 +86,7 @@ tags: utn diseño tp
     <https://discord.com/channels/1494698859509579878/1568731855937871982/1572348706483601625>
 - [ ] ??? Implementar el DELETE de donantes en Incentivos (¿Debe ser físico o lógico?) (Y, obviamente, que al eliminar un contacto en Donaciones, envíe esa operación a Incentivos)
 - [ ] Permitir eliminar físicamente a los donantes, entidades beneficiarias y camioneros o por lo menos sus datos para cumplir con las regulaciones de seguridad los datos personales de los usuarios en todos los servicios
-- [ ] Actualizar Diagrama de Casos de Uso
+- [x] Actualizar Diagrama de Casos de Uso
 - [~] Hacer diagrama de secuencia
 
 > agregar justificación de porqué solo podemos tener 100 usuarios

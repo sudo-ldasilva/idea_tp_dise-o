@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
 - [ ] Arreglar SMS Texbee (Celu de Anto)
 - [ ] Volver a pedir Twilio
 - [x] Eliminar el UUID de los bienes en la página de "asignaciones realizadas" de Entidad beneficiaria en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580730106194821236)

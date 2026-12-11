@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En Entidad Beneficiaria no debe poder cargar en la necesidad el bien, solo categoria y subcategoria
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
 - [ ] Arreglar SMS Texbee (Celu de Anto)

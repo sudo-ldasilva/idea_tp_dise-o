@@ -2,25 +2,26 @@
 
 tags: utn diseño tp
 
-reminder: 2026-12-12 Probar rama Aye
+reminder: 2026-12-12 Leo: Probar rama Aye
+reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en desktop)
 
 ---
 
 - [ ] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
-- [ ] En Entidad Beneficiaria no debe poder cargar en la necesidad el bien, solo categoria y subcategoria
+- [ ] En Entidad Beneficiaria no debería poder cargar en la necesidad el bien, solo categoria y subcategoria
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
 - [ ] Arreglar SMS Texbee (Celu de Anto)
 - [ ] Volver a pedir Twilio
 - [x] Eliminar el UUID de los bienes en la página de "asignaciones realizadas" de Entidad beneficiaria en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580730106194821236)
 - [ ] Probar si aparecen las donaciones vencidas
-- [-] Eliminar "Entrega registrada" de la pagina de confirmar recepcion de entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580629494358614016) --> Leo (sin subir los cambios)
-- [ ] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
+- [x] Eliminar "Entrega registrada" de la pagina de confirmar recepcion de entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580629494358614016)
+- [-] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
 - [ ] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
 - [x] Falta poder cargar una imagen del bien donado en la pantalla de "Ingreso al depósito" en Administrador
 - [x] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
 - [x] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
-- [ ] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front
+- [x] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front
 - [x] En el front, en la pantalla de inicio, eliminar "y verificadas" de "donaciones entregadas y verificadas"
 - [ ] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
 - [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak)
@@ -40,7 +41,7 @@ reminder: 2026-12-12 Probar rama Aye
 - [x] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
 - [x] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
 - [x] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
-- [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
+- [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
 - [x] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
 - [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
 - [x] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
@@ -57,7 +58,7 @@ reminder: 2026-12-12 Probar rama Aye
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
 - [x] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
-- [ ] Implementar GraphQL en el front
+- [-] Implementar GraphQL en el front --> Verificar
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 - [x] Actualizar diagrama clases
@@ -65,8 +66,8 @@ reminder: 2026-12-12 Probar rama Aye
 - [ ] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
 - [ ] Casos de prueba
-- [ ] Hacer deploy en azure de los servicios y keycloak
-- [ ] Configurar n8n en Azure
+- [x] Hacer deploy en azure de los servicios y keycloak
+- [x] Configurar n8n en Azure
 - [-] Eliminar el mocking del front-end
     - [-] Todas las pestañas de Entidad Beneficiaria
     - [-] Todas las pestañas de Donante

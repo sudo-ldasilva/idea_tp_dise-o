@@ -2,6 +2,8 @@
 
 tags: utn diseño tp
 
+reminder: 2026-12-12 Probar rama Aye
+
 ---
 
 - [ ] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion

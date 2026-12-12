@@ -7,29 +7,32 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 
 ---
 
-- [x] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
-- [x] En Entidad Beneficiaria no debería poder cargar en la necesidad el bien, solo categoria y subcategoria
+- [ ] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
-- [x] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
 - [ ] Arreglar SMS Texbee (Celu de Anto)
 - [ ] Volver a pedir Twilio
+- [ ] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
+- [-] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando? --> Milu lo está solucionando
+- [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak)
+- [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
+- [-] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26) --> Aye lo está solucionando
+- [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
+- [-] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158) --> Milu lo está solucionando
+- [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
+
+- [x] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
+- [x] En Entidad Beneficiaria no debería poder cargar en la necesidad el bien, solo categoria y subcategoria
+- [x] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña
 - [x] Eliminar el UUID de los bienes en la página de "asignaciones realizadas" de Entidad beneficiaria en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580730106194821236)
 - [x] Probar si aparecen las donaciones vencidas
 - [x] Eliminar "Entrega registrada" de la pagina de confirmar recepcion de entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580629494358614016)
-- [-] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
-- [ ] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
 - [x] Falta poder cargar una imagen del bien donado en la pantalla de "Ingreso al depósito" en Administrador
 - [x] El aviso de "Este campo es obligatorio." para el campo de Cantidad en Ingreso al Depósito de la pantalla de admin queda entre el campo y el texto de "unidad de medida". Lo ideal sería colocarlo a la derecha de las unidades de medida o abajo del input box [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580391638369312889)
 - [x] Estaría bueno que el front, en la carga de donaciones, si se ingresa un bien con fecha de vencimiento ya vencida, que no se deje cargar el bien
 - [x] Hay que permitir registrar en que depósito se está realizando las donaciones en la interfaz de admin del front
 - [x] En el front, en la pantalla de inicio, eliminar "y verificadas" de "donaciones entregadas y verificadas"
-- [-] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
-- [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak)
 - [x] Se tiene que poder especificar la dirección del depósito en "Ingreso al depósito" en el Administrador. Por ahora está hardcodeado en Medrano 951 internamente (mockeado)
-- [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
-
 - [x] En muchos lugares del front se muestra al usuario los UUID, eso es algo interno, no se debe mostrar
-- [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
 - [x] En Asignar Donación dentro del panel de Admin, las donaciones independientes con bienes perecederos no aparece la fecha de vencimiento dentro de "Vencimiento". [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580014318911758528)
 - [x] En Ingreso al depósito en Admin, habría que hacer algo para que el secretario / administrador no pueda agregar una fecha de vencimiento a la vez que clickea en "Es un bien usado", ya que habría una incongruencia
 - [x] En Ingreso al depósito en Admin, debería poder cargar más de un bien para una misma donación. Actualmente solo se puede un bien en el front
@@ -41,9 +44,7 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 - [x] Eliminar el UUID de la confirmacion en el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579982468272881724)
 - [x] Una donación que tenga más de un elemento del mismo bien (cantidad > 1), no es registrado por el front [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579980541480935534)
 - [x] En la donacion puedo apretar el botón de seguimiento aunque no esté en camino [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979946925891664)
-- [ ] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
 - [x] Dentro del administrador podemos seguir asignando donaciones a una necesidad por más que esté completa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579977032983519232)
-- [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
 - [x] El menú de "acerca de" en el navbar no hace falta que sea un desplegable si tiene una sola opción
 - [x] Si creo un donante, entro a su front, en "Incentivos" no marca las misiones a completar, dice que ya completo todo, cuando en realidad simplemente está en su primer categoria ya que no hizo ninguna donacion
 - [x] El toggle de mostrar insignias no funciona como donante en el front para las insignias
@@ -62,6 +63,7 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 - [x] Actualizar diagrama clases
+
 - [ ] Actualizar diagrama entidad relacion
 - [ ] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
@@ -135,7 +137,7 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 - [ ] que lo del bien del admin sea otra cosa porque si hay muchos bienes es muy largo, usar otro tipo de cajitas
 - [ ] que el selector de fechas en la de vencimiento te diga automáticamente un ejemplo después de ingresar la de ingreso
 - [ ] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
-- [ ] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
+- [x] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
 - [ ] si se ingresa un registrar donante, no se borre todo, te marque lo que está mal
 - [x] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
 - [~] tener otra alternativa además de social login con google

@@ -2,16 +2,14 @@
 
 tags: utn diseño tp
 
-reminder: 2026-12-12 Leo: Probar rama Aye
-reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en desktop)
-
 ---
 
+- [ ] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Arreglar SMS Texbee (Celu de Anto)
 - [ ] Volver a pedir Twilio
-- [ ] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
+- [x] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
 - [-] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando? --> Milu lo está solucionando
 - [ ] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak)
 - [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)

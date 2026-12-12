@@ -134,7 +134,7 @@ tags: utn diseño tp
 - [ ] calendario como despegar?
 - [ ] que lo del bien del admin sea otra cosa porque si hay muchos bienes es muy largo, usar otro tipo de cajitas
 - [ ] que el selector de fechas en la de vencimiento te diga automáticamente un ejemplo después de ingresar la de ingreso
-- [ ] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
+- [x] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
 - [x] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
 - [ ] si se ingresa un registrar donante, no se borre todo, te marque lo que está mal
 - [x] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó

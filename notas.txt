@@ -7,7 +7,7 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 
 ---
 
-- [ ] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
+- [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Arreglar SMS Texbee (Celu de Anto)
 - [ ] Volver a pedir Twilio

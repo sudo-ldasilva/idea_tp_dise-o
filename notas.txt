@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Actualizar datos de prueba para Straccia
 - [ ] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error

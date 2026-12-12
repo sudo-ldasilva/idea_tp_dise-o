@@ -7,6 +7,9 @@ reminder: 2026-12-12 Subir cambios en docker de Azure VM al repo (carpeta en des
 
 ---
 
+- [ ] En la rama de Aye, cuando intento crear una necesidad falla
+> frontend-1              | 2026-12-12T13:53:06.958Z  WARN 1 --- [frontend] [nio-8084-exec-3] [75192334fbda68bcfbe3289fa16cbac3-2f898de4160714c6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'unidad' for method parameter type String is not present]
+
 - [ ] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
 - [ ] En Entidad Beneficiaria no debería poder cargar en la necesidad el bien, solo categoria y subcategoria
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
@@ -312,3 +315,9 @@ Administrador:
 7. Entidad beneficiaria
 8. Necesidad extraordinaria
 9. Asignacion | Ranking
+
+## Azure
+- [https://donatrack-grupo6.duckdns.org/](https://donatrack-grupo6.duckdns.org/)
+- [https://auth-donatrack-grupo6.duckdns.org/](auth-https://donatrack-grupo6.duckdns.org/)
+- [https://autenticacion-donatrack-grupo6.duckdns.org/](autenticacion-https://donatrack-grupo6.duckdns.org/)
+- [20.88.54.255](20.88.54.255)

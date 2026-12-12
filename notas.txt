@@ -4,7 +4,6 @@ tags: utn diseño tp
 
 ---
 
-- [ ] Actualizar datos de prueba para Straccia
 - [ ] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
@@ -64,7 +63,7 @@ tags: utn diseño tp
 - [x] Actualizar diagrama clases
 
 - [ ] Actualizar diagrama entidad relacion
-- [ ] Juntar y expandir las justificaciones de diseño
+- [x] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
 - [ ] Casos de prueba
 - [x] Hacer deploy en azure de los servicios y keycloak
@@ -78,7 +77,7 @@ tags: utn diseño tp
 - [ ] Ver que decir en el video (script)
 - [ ] Hacer el video
 - [ ] Hacer la documentación de la API
-- [-] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
+- [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
 
 - [x] Agregar el envío a logística al script
 
@@ -141,7 +140,7 @@ tags: utn diseño tp
 - [x] cuando se cargue csv, la vista previa vaya cambiando lo nuevo así se nota que está haciendo algo y no se trabó
 - [~] tener otra alternativa además de social login con google
 
-- [ ] Autenticacion: completar el diagrama de arquitectura
+- [x] Autenticacion: completar el diagrama de arquitectura
 - [ ] Autenticacion: necesitamos diagrama de clase
 - [x] Autenticacion: que todos puedan probar autenticación
 
@@ -195,7 +194,7 @@ Administrador:
 - [x] Probar back-end en al nube por completo, y su interacción con los demás servicios
 
 - [x] Probar más de un servicio de logística corriendo
-- [ ] Probar más de una donación por necesidad
+- [x] Probar más de una donación por necesidad
 - [x] La asignacion no checkea si la donacion ya está asignada
 - [x] Incentivos debe recibir (y guardar) como atributo del Donante un atributo "nombre" (que en el caso de PersonaHumana es nombreYApellido y PersonaJuridica es razonSocial) que luego se envia a n8n.
 - [x] Tambien hay que implementar que cada cambio en Donaciones de un Donante se envíe a Incentivos

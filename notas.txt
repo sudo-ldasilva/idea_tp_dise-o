@@ -4,21 +4,22 @@ tags: utn diseño tp
 
 ---
 
-- [ ] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
+- [x] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
 - [ ] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Arreglar SMS Texbee (Celu de Anto)
-- [ ] Volver a pedir Twilio
+- [x] Volver a pedir Twilio
 - [x] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
-- [-] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando? --> Milu lo está solucionando
+- [x] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
 - [-] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak) --> Cata lo está haciendo
-- [ ] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
-- [-] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26) --> Aye lo está solucionando
-- [ ] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108)
-- [-] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158) --> Milu lo está solucionando
-- [ ] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952)
+- [x] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
+- [x] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
+- [-] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108) --> Milu
+- [x] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
+- [-] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952) --> Milu
 
+- [x] Eliminar campañas de necesidad desde el front
 - [x] Falta mostrar el texto de la situacionExcepcional de la entidad beneficia en Asignar Donacion
 - [x] En Entidad Beneficiaria no debería poder cargar en la necesidad el bien, solo categoria y subcategoria
 - [x] Solucionar problema en Entidad Beneficiaria: Tiene que poder cargar más de una necesidad individual para una campaña

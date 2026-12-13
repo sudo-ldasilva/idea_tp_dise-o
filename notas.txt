@@ -6,7 +6,7 @@ tags: utn diseño tp
 
 - [ ] En el bien donado del donante en el front aparece el último estado de la donacion, no el historial completo de la donacion [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581678916857372836)
 - [x] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
-- [ ] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
+- [x] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
 - [ ] En Azure si quiero subir una foto del bien donado (en Ingreso al Deposito en admin), no me deja, tira error
 - [ ] Arreglar SMS Texbee (Celu de Anto)

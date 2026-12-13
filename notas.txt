@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] En Mis Donaciones de Donante los filtros de estado y categoria-subcategoria no funcionan correctamente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581789812741116025) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581789917657301096)
 - [ ] Recepcion confirmada muestra el UUID de la entrega, NO tiene que hacerlo [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581788156175327324)
 - [ ] Overflow en el desplegable del usuario por el nombre si es muy largo [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581787721049964757)
 - [ ] Si tengo dos entregas a una misma entidad beneficiaria, en el mapa de "Entregas en traslado" figura repetido el punto, y no está bien localizado sobre el mapa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581787319814594630)

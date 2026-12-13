@@ -4,6 +4,7 @@ tags: utn diseño tp
 
 ---
 
+- [ ] Actualizar el n8n de la nube con los cambios en local
 - [ ] En el bien donado del donante en el front aparece el último estado de la donacion, no el historial completo de la donacion [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581678916857372836)
 - [x] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
 - [x] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida

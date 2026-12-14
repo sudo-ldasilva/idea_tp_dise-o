@@ -5,7 +5,7 @@ tags: utn diseño tp
 ---
 
 - [x] En los datos de prueba tengo 2 donaciones en traslado, que no tienen camión asignado (como que no existen en logística o algo así, no sé) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582009524934414350)
-- [ ] Modificar DER: En logística, las Entregas tienen un DBRef a la Ruta "Ruta" y "paradaId" el UUID de la Parada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582028342490702027) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582011380398030921)
+- [x] Modificar DER: En logística, las Entregas tienen un DBRef a la Ruta "Ruta" y "paradaId" el UUID de la Parada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582028342490702027) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582011380398030921)
 
 - [x] Eliminar lo de "donacion 200000" en chofer en paradas [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581847109852856474)
 
@@ -14,7 +14,7 @@ tags: utn diseño tp
 - [x] Overflow en el desplegable del usuario por el nombre si es muy largo [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581787721049964757)
 - [x] Si tengo dos entregas a una misma entidad beneficiaria, en el mapa de "Entregas en traslado" figura repetido el punto, y no está bien localizado sobre el mapa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581787319814594630)
 
-- [ ] Actualizar el n8n de la nube con los cambios en local
+- [x] Actualizar el n8n de la nube con los cambios en local
 - [x] En el bien donado del donante en el front aparece el último estado de la donacion, no el historial completo de la donacion [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581678916857372836)
 - [x] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
 - [x] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
@@ -72,15 +72,15 @@ tags: utn diseño tp
 
 - [x] Probar que en la carga de CSV con 2 registros (!) se envíen a KeyCloak
 - [x] Poner el link de invitación al Discord en el front (ponerlo como variable de entorno)
-- [-] Implementar GraphQL en el front --> Verificar
+- [?] Implementar GraphQL en el front
 - [x] Terminar de configurar Keycloak local
 - [x] Guardar UUID en keycloak [Claude](https://claude.ai/share/3389ab70-5a21-4c63-83a1-4697b7972f27)
 - [x] Actualizar diagrama clases
 
-- [ ] Actualizar diagrama entidad relacion
+- [x] Actualizar diagrama entidad relacion
 - [x] Juntar y expandir las justificaciones de diseño
 - [~] Hacer diagrama de secuencia
-- [ ] Casos de prueba
+- [x] Casos de prueba
 - [x] Hacer deploy en azure de los servicios y keycloak
 - [x] Configurar n8n en Azure
 - [x] Eliminar el mocking del front-end
@@ -91,8 +91,8 @@ tags: utn diseño tp
 - [x] Implementar referencia_id en Keycloak para almacenar la patente del Camion del Chofer
 - [x] Ver que decir en el video (script)
 - [-] Hacer el video
-- [-] Hacer la documentación de la API
-- [-] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
+- [~] Hacer la documentación de la API
+- [x] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
 
 - [x] Agregar el envío a logística al script
 
@@ -148,7 +148,7 @@ tags: utn diseño tp
 - [x] ..Notificaciones no debería estar conectado con el front?
 - [ ] calendario como despegar?
 - [ ] que lo del bien del admin sea otra cosa porque si hay muchos bienes es muy largo, usar otro tipo de cajitas
-- [ ] que el selector de fechas en la de vencimiento te diga automáticamente un ejemplo después de ingresar la de ingreso
+- [~] que el selector de fechas en la de vencimiento te diga automáticamente un ejemplo después de ingresar la de ingreso
 - [x] en el chofer de rutas sea diferente el de marcar a los round buttons? algo más cómodo para el celu. Probar lo de sacar foto y que se pueda subir a algún lado
 - [x] en el teléfono poner código del país (cajita con la bandera y el +número?) o código de área
 - [x] si se ingresa un registrar donante, no se borre todo, te marque lo que está mal
@@ -156,7 +156,7 @@ tags: utn diseño tp
 - [~] tener otra alternativa además de social login con google
 
 - [x] Autenticacion: completar el diagrama de arquitectura
-- [ ] Autenticacion: necesitamos diagrama de clase
+- [x] Autenticacion: necesitamos diagrama de clase
 - [x] Autenticacion: que todos puedan probar autenticación
 
 ## Endpoints faltantes para que el front consuma al back:

@@ -5,8 +5,8 @@ tags: utn diseño tp
 ---
 
 - [ ] En Entidad beneficiaria se debe poder elegir cual de todas las entregas se quiere rellenar el comprobante de recepción, no que te tire a rellenar el primer comprobante que encuentre
-- [ ] En comprobante de recepcion (dentro de Entidad Beneficiaria del frontend) solo se muestra un bien de toda la entrega, cuando en realidad debería mostrarse todos los bienes de la entrega [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582144174235324588)
-- [ ] La hora dentro de comprobante de recepción (de la fecha limite para confirmar la recepción) está mal [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582144082069823508)
+- [x] En comprobante de recepcion (dentro de Entidad Beneficiaria del frontend) solo se muestra un bien de toda la entrega, cuando en realidad debería mostrarse todos los bienes de la entrega [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582144174235324588)
+- [x] La hora dentro de comprobante de recepción (de la fecha limite para confirmar la recepción) está mal [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582144082069823508)
 - [x] En los datos de prueba tengo 2 donaciones en traslado, que no tienen camión asignado (como que no existen en logística o algo así, no sé) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582009524934414350)
 - [x] Modificar DER: En logística, las Entregas tienen un DBRef a la Ruta "Ruta" y "paradaId" el UUID de la Parada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582028342490702027) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582011380398030921)
 

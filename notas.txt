@@ -332,4 +332,5 @@ Administrador:
 - [https://donatrack-grupo6.duckdns.org/](https://donatrack-grupo6.duckdns.org/)
 - [https://auth-donatrack-grupo6.duckdns.org/](auth-https://donatrack-grupo6.duckdns.org/)
 - [https://autenticacion-donatrack-grupo6.duckdns.org/](autenticacion-https://donatrack-grupo6.duckdns.org/)
-- [20.88.54.255](20.88.54.255)
+- Server IP: [20.88.54.255](20.88.54.255)
+- [Swagger donaciones](http://20.88.54.255:8080/swagger-ui/index.html#/)

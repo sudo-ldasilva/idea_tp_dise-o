@@ -4,8 +4,8 @@ tags: utn diseño tp
 
 ---
 
-- [ ] En los datos de prueba tengo 2 donaciones en traslado, que no tienen camión asignado (como que no existen en logística o algo así, no sé) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582009524934414350)
-- [ ] En logística, las entregas están asociadas a paradas. Modificamos esto y ahora no es así, sino que se asocian a la ruta. Revisar los cambios que hicimos respecto a eso con logística [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582028342490702027) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582011380398030921)
+- [x] En los datos de prueba tengo 2 donaciones en traslado, que no tienen camión asignado (como que no existen en logística o algo así, no sé) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582009524934414350)
+- [ ] Modificar DER: En logística, las Entregas tienen un DBRef a la Ruta "Ruta" y "paradaId" el UUID de la Parada [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582028342490702027) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1582011380398030921)
 
 - [x] Eliminar lo de "donacion 200000" en chofer en paradas [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581847109852856474)
 

@@ -4,7 +4,7 @@ tags: utn diseño tp
 
 ---
 
-- [ ] Eliminar lo de "donacion 200000" en chofer en paradas [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581847109852856474)
+- [x] Eliminar lo de "donacion 200000" en chofer en paradas [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581847109852856474)
 
 - [x] En Mis Donaciones de Donante los filtros de estado y categoria-subcategoria no funcionan correctamente [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581789812741116025) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581789917657301096)
 - [x] Recepcion confirmada muestra el UUID de la entrega, NO tiene que hacerlo [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581788156175327324)
@@ -12,7 +12,7 @@ tags: utn diseño tp
 - [x] Si tengo dos entregas a una misma entidad beneficiaria, en el mapa de "Entregas en traslado" figura repetido el punto, y no está bien localizado sobre el mapa [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581787319814594630)
 
 - [ ] Actualizar el n8n de la nube con los cambios en local
-- [ ] En el bien donado del donante en el front aparece el último estado de la donacion, no el historial completo de la donacion [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581678916857372836)
+- [x] En el bien donado del donante en el front aparece el último estado de la donacion, no el historial completo de la donacion [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581678916857372836)
 - [x] Estaría bueno que te diga cuales son las que al desactivar una necesidad, elimina el resto. (Esto es cuando intento eliminar una necesidad individual, que en realidad elimino una campaña) [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1581445040939729008)
 - [x] Agregar que el camionero pueda poner que no pudo visitar la parada, ingresando una descripcion. Esto enviaria a logistica (y que luego se lo mandaria a donaciones) que la entrega fue fallida
 - [x] En el mapa de donaciones entregadas, si no hay donaciones entregadas, no tiene que mostrar el mapa con el detalle de la entrega si no hay ninguna, no tiene sentido, tendría que mostrar algo que indique que no hay donaciones entregadas todavía
@@ -21,10 +21,10 @@ tags: utn diseño tp
 - [x] Volver a pedir Twilio
 - [x] Hay un identificador medio raro en Bien de asignacion realizada y en la entrega dentro de la pestaña "Entregas en traslado" de la entidad beneficiaria [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580628468561874974)
 - [x] En el front se calcula el ranking dentro del front, cuando debería pedirle a incentivos. ¿También hay otro problema: actualmente incentivos calcula el ranking del mes actual y luego lo persiste por todo el mes, debería ser el ranking del ultimo mes, ya que el mes actual está en curso y la gente va donando?
-- [-] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak) --> Cata lo está haciendo
+- [x] Estaría bueno en la pantalla de administrador que se puedan cargar las entidades beneficiarias y choferes (en realidad para registrar un chofer, solo hay que incluir el mail cuando se registra un camion, para que el front se contacte con autenticacion para crearle una cuenta tipo CHOFER y le asigne esa patente al mail dentro de Keycloak)
 - [x] Como decision/justificacion de diseño debemos agregar que la segmentación se realiza en horario de baja carga (madrugada) para evitar sobrecargar el sistema, lo mismo para la generación de rutas (envio de donaciones a logística para que genere las rutas del dia)
 - [x] Revisar la confirmación entrega de entidad beneficiaria y chofer (ver chat whatsapp 10/12/26)
-- [-] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108) --> Milu
+- [x] En Confirmar Recepción de Entidad Beneficiaria están mockeadas las fechas. [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1580023375609471108) --> Milu
 - [x] Puedo iniciar sesión por más que ya tenga la sesión iniciada [Ver foto de Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579979584760447158)
 - [x] En el bien donado del Donante en el front aparece la hora de donacion, que no la tenemos [Discord](https://discord.com/channels/1494698859509579878/1568731855937871982/1579974641978703952) --> Milu
 
@@ -79,16 +79,16 @@ tags: utn diseño tp
 - [ ] Casos de prueba
 - [x] Hacer deploy en azure de los servicios y keycloak
 - [x] Configurar n8n en Azure
-- [-] Eliminar el mocking del front-end
-    - [-] Todas las pestañas de Entidad Beneficiaria
-    - [-] Todas las pestañas de Donante
-    - [-] Todas las pestañas de Chofer
+- [x] Eliminar el mocking del front-end
+    - [x] Todas las pestañas de Entidad Beneficiaria
+    - [x] Todas las pestañas de Donante
+    - [x] Todas las pestañas de Chofer
 - [x] Implementar referenceId en Keycloak para almacenar el UUID del Donante o Entidad beneficiaria, asi luego se lo pasa al frontend
 - [x] Implementar referencia_id en Keycloak para almacenar la patente del Camion del Chofer
-- [ ] Ver que decir en el video (script)
-- [ ] Hacer el video
-- [ ] Hacer la documentación de la API
-- [ ] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
+- [x] Ver que decir en el video (script)
+- [-] Hacer el video
+- [-] Hacer la documentación de la API
+- [-] Hacer un script de BD con datos de prueba para Straccia (no vale la que tenemos en local solamente porque está incompleta). Tenemos que agregar donantes, donaciones (normales y segmentadas) de ejemplo, etc.
 
 - [x] Agregar el envío a logística al script
 

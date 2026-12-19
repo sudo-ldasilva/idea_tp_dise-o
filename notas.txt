@@ -312,7 +312,7 @@ Administrador:
     - Autenticación: 8085
     - Keycloak: 8180
 
-- Deploy:
+- Deploy Render:
     - Donaciones: https://ddsi-k3002-g6-2026-donaciones.onrender.com
     - Incentivos: https://ddsi-k3002-g6-2026-incentivos.onrender.com
     - Notificaciones: https://ddsi-k3002-g6-2026-notificaciones.onrender.com
